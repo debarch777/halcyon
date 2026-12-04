@@ -1,12 +1,89 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Halcyon: One-Thumb Launcher</title><link rel="icon" href="/halcyon/img/icon.png"><style>@font-face{font-family:S;src:url(/halcyon/serif.ttf)}@font-face{font-family:M;src:url(/halcyon/mono.ttf)}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Halcyon: One-Thumb Launcher</title>
+<meta name="description" content="A minimalist Android home screen made for one thumb. Your apps fan out under your thumb, the clock is yours to shape, and every colour comes from your wallpaper.">
+<link rel="icon" href="/halcyon/img/icon.png"><style>@font-face{font-family:S;src:url(/halcyon/serif.ttf)}@font-face{font-family:M;src:url(/halcyon/mono.ttf)}
 *{box-sizing:border-box}body{margin:0;background:#0e1116;color:#efeae1;font:17px/1.65 M,ui-monospace,monospace}
-a{color:#f2a98a}main{max-width:760px;margin:0 auto;padding:72px 24px 96px}h1,h2{font-family:S,Georgia,serif;font-weight:400;letter-spacing:-.5px}
-h1{font-size:64px;line-height:1;margin:0 0 18px}h2{font-size:34px;margin:48px 0 12px}p,li{color:#cfc9bf}
-.shots{display:flex;gap:14px;margin:40px 0;overflow-x:auto}.shots img{height:480px;border-radius:22px;box-shadow:0 0 0 1px #ffffff1a}
-.icon{width:72px;height:72px;border-radius:18px;margin-bottom:28px}footer{margin-top:64px;font-size:14px;color:#8d877e}</style></head><body><main><img class="icon" src="img/icon.png" alt="">
-<h1>Halcyon</h1><p>A minimalist home screen for Android, made for one thumb.</p>
-<p>Your home screen is a clock, a thin curve where your thumb rests, and your wallpaper. Slide from the corner and your apps fan out. Every color comes from your wallpaper. A mindful pause slows you down before the apps that pull you in.</p>
-<div class="shots"><img src="img/1.jpg" alt="Home screen with music playing"><img src="img/2.jpg" alt="The Arc of apps under a thumb"><img src="img/3.jpg" alt="Mindful pause"></div>
-<h2>Free, with Pro when you want more</h2>
-<p>Everything you need is free. Pro adds mindful pause, icon packs, more clock layouts, typefaces, visualizers and widgets. Every new install gets all of Pro free for 14 days; after that, one payment keeps it for good. No subscription, no ads, no tracking.</p>
-<p>Coming soon to Google Play. Questions: <a href="mailto:sourabharit.dev@gmail.com">sourabharit.dev@gmail.com</a></p><footer><a href="/halcyon/">Halcyon</a> · <a href="/halcyon/privacy/">Privacy</a> · <a href="/halcyon/credits/">Credits</a> · <a href="mailto:sourabharit.dev@gmail.com">sourabharit.dev@gmail.com</a></footer></main></body></html>
+a{color:#f2a98a}main{max-width:880px;margin:0 auto;padding:72px 24px 96px}h1,h2{font-family:S,Georgia,serif;font-weight:400;letter-spacing:-.5px}
+h1{font-size:64px;line-height:1;margin:0 0 18px}h2{font-size:38px;line-height:1.1;margin:88px 0 14px}p,li{color:#cfc9bf}p,.cols{max-width:680px}
+.lead{font-size:19px;color:#efeae1}
+.shots{display:flex;gap:16px;margin:32px -24px 0;padding:0 24px 12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:24px}
+figure{margin:0;flex:none;scroll-snap-align:start}figure img{display:block;height:462px;width:260px;border-radius:22px;box-shadow:0 0 0 1px #ffffff1a;background:#1a1e25}
+figcaption{width:260px;margin-top:10px;font-size:13px;line-height:1.5;color:#8d877e}
+.pro{display:inline-block;margin-left:6px;padding:0 6px;border:1px solid #f2a98a66;border-radius:6px;color:#f2a98a;font-size:11px;letter-spacing:.5px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px}.cols h3{font:400 22px S,Georgia,serif;margin:8px 0 4px;color:#efeae1}.cols ul{margin:0;padding-left:18px}
+@media (min-width:900px){.shots{flex-wrap:wrap;row-gap:28px}}
+@media (max-width:560px){h1{font-size:52px}h2{font-size:31px;margin-top:72px}figure img{height:400px;width:225px}figcaption{width:225px}.cols{grid-template-columns:1fr}}
+.icon{width:72px;height:72px;border-radius:18px;margin-bottom:28px}footer{margin-top:88px;font-size:14px;color:#8d877e}</style></head><body><main><img class="icon" src="img/icon.png" alt="">
+<h1>Halcyon</h1>
+<p class="lead">A home screen for Android, made for one thumb.</p>
+<p>The home screen is a clock, a thin curve where your thumb rests, and your wallpaper. Nothing else until you need it.</p>
+<div class="shots">
+<figure><img src="img/home-music.jpg" width="260" height="462" alt="Home screen at sunset: a large serif clock, the song that's playing, sunrise and moon phase, and a spectrum moving along a thin curve"><figcaption>Your music, the sun and the moon, under the clock.</figcaption></figure>
+<figure><img src="img/arc.jpg" width="260" height="462" alt="The Arc open over a dark aurora: app icons fanned along two curves, letters along the edge, the word Phone where the clock was"><figcaption>Slide from the corner and your apps fan out. The one under your thumb lights up and its name takes the clock's place.</figcaption></figure>
+<figure><img src="img/home-free.jpg" width="260" height="462" alt="The free version: a classic clock, Now playing with controls, and a wave ribbon along the curve"><figcaption>The free version: Classic clock, Now playing, the Wave.</figcaption></figure>
+</div>
+
+<h2>Put your thumb on the curve.</h2>
+<p>Press near the corner and your ten favourite apps fan out under your thumb. Keep sliding onto the letters along the edge to reach any other app. Let go to open. Left-handed? It flips to the other side.</p>
+<div class="shots">
+<figure><img src="img/arc-left.jpg" width="260" height="462" loading="lazy" alt="The Arc mirrored on the left side over city lights at night, with Messages selected"><figcaption>Left-handed mode mirrors everything.</figcaption></figure>
+</div>
+
+<h2>Or type two letters.</h2>
+<p>Swipe up anywhere and type (the keyboard can open by itself if you like). The best match is already waiting by your thumb, so Enter opens it. Initials work too. The full list has a letter rail you can scrub.</p>
+<div class="shots">
+<figure><img src="img/search.jpg" width="260" height="462" loading="lazy" alt="Search: the letters me typed, Messages completed in grey, results above the keyboard"><figcaption>Type "me", press Enter, Messages opens.</figcaption></figure>
+<figure><img src="img/list.jpg" width="260" height="462" loading="lazy" alt="The full app list in large type over a dark mountain photo, with a thin letter rail on the right"><figcaption>Every app, A to Z, with a rail for your thumb.</figcaption></figure>
+</div>
+
+<h2>Six ways to tell the time.</h2>
+<p>Classic, stacked, in words, outlined, dot-matrix or a ring, in five typefaces and three sizes. Classic in Grotesk or Mono is free.</p>
+<div class="shots">
+<figure><img src="img/style.jpg" width="260" height="462" loading="lazy" alt="The Style sheet listing six clock layouts and five typefaces"><figcaption>Every layout and typeface, in one sheet.</figcaption></figure>
+<figure><img src="img/words.jpg" width="260" height="462" loading="lazy" alt="The time written as almost twenty-five past eight in italic serif over a blue horizon"><figcaption>In words.<span class="pro">PRO</span></figcaption></figure>
+<figure><img src="img/dots.jpg" width="260" height="462" loading="lazy" alt="A dot-matrix clock over the Matterhorn at sunset"><figcaption>Dot-matrix.<span class="pro">PRO</span></figcaption></figure>
+<figure><img src="img/stacked.jpg" width="260" height="462" loading="lazy" alt="Hours and minutes stacked in heavy rounded numerals over a pale cloudy peak"><figcaption>Stacked, in Soft.<span class="pro">PRO</span></figcaption></figure>
+</div>
+
+<h2>Your music, along the curve.</h2>
+<p>Seven visualizers move with whatever is playing. Wave is free.</p>
+<div class="shots">
+<figure><img src="img/bars.jpg" width="260" height="462" loading="lazy" alt="Bars rising along the bottom edge under a bold clock, over city lights at night"><figcaption>Bars, along the bottom edge.<span class="pro">PRO</span></figcaption></figure>
+<figure><img src="img/viz.jpg" width="260" height="462" loading="lazy" alt="The Visualizer sheet listing Off, Dots, Pulse, Orbit, Spectrum, Wave, Scope and Bars"><figcaption>All seven, each with a short note.</figcaption></figure>
+</div>
+
+<h2>Small things under the clock.</h2>
+<p>Now playing, your next events, a focus timer, a note, sunrise and the moon are free. Countdown, world clock, progress and screen time come with Pro. Android widgets work too.</p>
+<div class="shots">
+<figure><img src="img/widgets-day.jpg" width="260" height="462" loading="lazy" alt="Under the clock: two events for today, a focus timer counting down, and a note saying water the plants"><figcaption>Your day: events, a focus timer, a note.</figcaption></figure>
+<figure><img src="img/widgets-pro.jpg" width="260" height="462" loading="lazy" alt="A ring clock with a countdown to a trip, the time in Lisbon, and how much of the year has passed"><figcaption>Countdown, world clock, the year so far.<span class="pro">PRO</span></figcaption></figure>
+<figure><img src="img/widgets.jpg" width="260" height="462" loading="lazy" alt="The Widgets sheet listing every widget and whether it is on"><figcaption>Turn each one on or off.</figcaption></figure>
+</div>
+
+<h2>A pause before the apps that pull you in.</h2>
+<p>Hold any app you open too often and turn on Mindful pause. When you open one, Halcyon waits five seconds and tells you how many times you've opened it today. Most of the time, that's enough.</p>
+<div class="shots">
+<figure><img src="img/pause.jpg" width="260" height="462" loading="lazy" alt="A pause screen: Video, for the third time today. Take a breath, it opens in a moment if you still want it"><figcaption>Five seconds, and an honest number.<span class="pro">PRO</span></figcaption></figure>
+</div>
+
+<h2>Change the photo, everything follows.</h2>
+<p>Every colour Halcyon draws comes from your wallpaper, and text stays readable on light photos and dark ones. Icons can take on the wallpaper's tint, keep their own colours, or come from an icon pack.<span class="pro">PRO</span></p>
+<div class="shots">
+<figure><img src="img/wp-rooftops.jpg" width="260" height="462" loading="lazy" alt="The same Arc tinted warm over a red sunset"><figcaption>Sunset.</figcaption></figure>
+<figure><img src="img/wp-horizon.jpg" width="260" height="462" loading="lazy" alt="The same Arc tinted blue over a twilight horizon"><figcaption>Twilight.</figcaption></figure>
+<figure><img src="img/wp-fog.jpg" width="260" height="462" loading="lazy" alt="The same Arc in dark ink over a pale foggy peak"><figcaption>Fog.</figcaption></figure>
+</div>
+
+<h2>Free, and Pro if you want more.</h2>
+<p>Every install gets all of Pro free for 14 days. After that, one payment keeps it for good. No subscription, no ads.</p>
+<div class="cols">
+<div><h3>Free</h3><ul><li>The Arc, search and the app list</li><li>Classic clock in Grotesk or Mono</li><li>Wave visualizer</li><li>Now playing, Agenda, Focus, Note, Sun &amp; moon</li><li>Android widgets</li><li>Colours from your wallpaper</li></ul></div>
+<div><h3>Pro</h3><ul><li>Mindful pause</li><li>Icon packs</li><li>5 more clock layouts</li><li>3 more typefaces</li><li>6 more visualizers</li><li>Countdown, World clock, Progress, Screen time</li></ul></div>
+</div>
+
+<h2>Nothing leaves your phone.</h2>
+<p>No account, no ads, no tracking. Each permission is asked for only when you turn on the feature that needs it. <a href="/halcyon/privacy/">Privacy policy</a>.</p>
+<div class="shots">
+<figure><img src="img/privacy.jpg" width="260" height="462" loading="lazy" alt="The Privacy sheet: data collected none, data shared none, ads analytics tracking none"><figcaption>The same answer inside the app.</figcaption></figure>
+</div>
+
+<p style="margin-top:72px">Coming soon to Google Play. Questions: <a href="mailto:sourabharit.dev@gmail.com">sourabharit.dev@gmail.com</a></p><footer><a href="/halcyon/">Halcyon</a> · <a href="/halcyon/privacy/">Privacy</a> · <a href="/halcyon/credits/">Credits</a> · <a href="mailto:sourabharit.dev@gmail.com">sourabharit.dev@gmail.com</a></footer></main></body></html>
